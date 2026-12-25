@@ -1,0 +1,3 @@
+# Windcrest
+
+Central region of the largest charted continent. This area contains a large city, some strongholds, outposts, and many villages. It is the central hub for civilized life in Eterra after the calamity. Due to the large population of the region there are relatively few threats in the wilderness, poachers and trappers maintain most of the hunting grounds. The goblins have mostly retreated south to the mountains but they still raid any settlement that encroaches too close to the foothills. The weather is temperate with frequent wind stores which power the many mills in the region that feed the abundant population. There are many trade routes and safe roads to travel with few encounters of bandits and brigands.

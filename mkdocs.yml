@@ -1,0 +1,24 @@
+site_name: D&D OKC Gamers - Eterra
+theme: cinder
+nav:
+  - OOC Info:
+    - House Rules: rules/index.md
+    - Sessions:
+      - Session 0: sessions/00-creation.md
+      - Session 1: sessions/01-introduction.md
+  - Lore:
+    - World History: lore/index.md
+    - Legends: lore/legends.md
+  - World: 
+    - Eterra: 
+      - Eterra: world/index.md
+      - Windcrest: 
+        - Windcrest: world/windcrest/index.md
+        - Cities: world/windcrest/cities.md
+        - Guilds: world/windcrest/guilds.md
+      - Kaldogan Cliffs: world/kaldogan_cliffs/index.md
+      - Esperia: world/esperia/index.md
+  - Factions:
+    - Factions: factions/index.md
+    - Caldwell Family: factions/caldwell.md
+  
